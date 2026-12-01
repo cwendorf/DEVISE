@@ -20,5 +20,5 @@ Though it works with base R and all packages, `DEVISE` is designed to work parti
 
 ### Resources
 
-- [Reference](./man/README.md): Documentation for all exported functions, including usage, arguments, return values, and examples.
-- [Articles](./vignettes/README.md): Examples demonstrating how to use `DEVISE` directly and in conjunction with other packages.
+- [Reference](./reference/README.md): Documentation for all exported functions, including usage, arguments, return values, and examples.
+- [Articles](./articles/README.md): Examples demonstrating how to use `DEVISE` directly and in conjunction with other packages.

@@ -31,8 +31,8 @@ source("https://raw.githubusercontent.com/cwendorf/DEVISE/main/source-DEVISE.R")
 This package includes the following documentation:
 
 - [Introduction](./docs/README.md): Overview of the package, listing of associated packages, and links to all resources.
-- [Reference](./docs/man/README.md): Documentation for all exported functions, including usage, arguments, return values, and examples.
-- [Articles](./docs/vignettes/README.md): Examples demonstrating how to use `DEVISE` directly and in conjunction with other packages.
+- [Reference](./docs/reference/README.md): Documentation for all exported functions, including usage, arguments, return values, and examples.
+- [Articles](./docs/articles/README.md): Examples demonstrating how to use `DEVISE` directly and in conjunction with other packages.
 
 ### Citation
 

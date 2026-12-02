@@ -52,7 +52,7 @@ Conditions |> style_matrix(title = "Table 1a: Means and Confidence Intervals for
 Conditions |> plot_conditions(title = "Figure 1a: Means and Confidence Intervals for Conditions")
 ```
 
-![](figures/base-case1-conditions-1.png)<!-- -->
+![Confidence Intervals from Raw Data](figures/base-case1-conditions-1.png)<!-- -->
 
 Compute the comparison interval between the two selected conditions
 directly in `t.test()`.
@@ -83,4 +83,4 @@ Comparison |> style_matrix(title = "Table 1b: Means and Confidence Intervals for
 Comparison |> plot_comparison(title = "Figure 1b: Means and Confidence Intervals for a Comparison")
 ```
 
-![](figures/base-case1-comparison-1.png)<!-- -->
+![Confidence Intervals from Raw Data](figures/base-case1-comparison-1.png)<!-- -->

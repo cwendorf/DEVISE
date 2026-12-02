@@ -46,7 +46,7 @@ Conditions |> style_matrix(title = "Table 1a: Means and Confidence Intervals for
 Conditions |> plot_conditions(title = "Figure 1a: Means and Confidence Intervals for Conditions")
 ```
 
-![](figures/direct-case1-conditions-1.png)<!-- -->
+![Estimates from a Single Source](figures/direct-case1-conditions-1.png)<!-- -->
 
 Enter the comparison statistics for the selected conditions.
 
@@ -76,7 +76,7 @@ Comparison |> style_matrix(title = "Table 1b: Means and Confidence Intervals for
 Comparison |> plot_comparison(title = "Figure 1b: Means and Confidence Intervals for a Comparison")
 ```
 
-![](figures/direct-case1-comparison-1.png)<!-- -->
+![Estimates from a Single Source](figures/direct-case1-comparison-1.png)<!-- -->
 
 ### Estimates from Multiple Studies
 
@@ -111,4 +111,4 @@ Studies |> style_matrix(title = "Table 2: Means and Confidence Intervals Across 
 Studies |> plot_conditions(title = "Figure 2: Means and Confidence Intervals Across Studies")
 ```
 
-![](figures/direct-case2-studies-1.png)<!-- -->
+![Estimates from Multiple Studies](figures/direct-case2-studies-1.png)<!-- -->

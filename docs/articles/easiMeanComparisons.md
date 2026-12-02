@@ -47,7 +47,7 @@ Conditions |> style_matrix(title = "Table 1a: Means and Confidence Intervals for
 Conditions |> plot_conditions(title = "Figure 1a: Means and Confidence Intervals for Conditions")
 ```
 
-![](figures/easi-case1-conditions-1.png)<!-- -->
+![Confidence Intervals from Raw Data Input](figures/easi-case1-conditions-1.png)<!-- -->
 
 Estimate the comparison intervals for the selected conditions.
 
@@ -76,7 +76,7 @@ Comparison |> style_matrix(title = "Table 1b: Means and Confidence Intervals for
 Comparison |> plot_comparison(title = "Figure 1b: Means and Confidence Intervals for a Comparison")
 ```
 
-![](figures/easi-case1-comparison-1.png)<!-- -->
+![Confidence Intervals from Raw Data Input](figures/easi-case1-comparison-1.png)<!-- -->
 
 ### Confidence Intervals from Summary Statistics Input
 
@@ -116,7 +116,7 @@ Conditions |> style_matrix(title = "Table 2a: Means and Confidence Intervals for
 Conditions |> plot_conditions(title = "Figure 2a: Means and Confidence Intervals for Conditions")
 ```
 
-![](figures/easi-case2-conditions-1.png)<!-- -->
+![Confidence Intervals from Summary Statistics Input](figures/easi-case2-conditions-1.png)<!-- -->
 
 Compute the comparison interval for the summary-input workflow.
 
@@ -145,4 +145,4 @@ Comparison |> style_matrix(title = "Table 2b: Means and Confidence Intervals for
 Comparison |> plot_comparison(title = "Figure 2b: Means and Confidence Intervals for a Comparison")
 ```
 
-![](figures/easi-case2-comparison-1.png)<!-- -->
+![Confidence Intervals from Summary Statistics Input](figures/easi-case2-comparison-1.png)<!-- -->

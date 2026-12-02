@@ -49,7 +49,7 @@ Estimate condition means and intervals from the raw data.
 
 Format and visualize the condition intervals.
 
-```{r,easi-case1-conditions}
+```{r,easi-case1-conditions, fig.alt="Confidence Intervals from Raw Data Input"}
 Conditions |> style_matrix(title = "Table 1a: Means and Confidence Intervals for Conditions")
 Conditions |> plot_conditions(title = "Figure 1a: Means and Confidence Intervals for Conditions")
 ```
@@ -62,7 +62,7 @@ Estimate the comparison intervals for the selected conditions.
 
 Present the comparison in a formatted table and plot.
 
-```{r,easi-case1-comparison}
+```{r,easi-case1-comparison, fig.alt="Confidence Intervals from Raw Data Input"}
 Comparison |> style_matrix(title = "Table 1b: Means and Confidence Intervals for a Comparison")
 Comparison |> plot_comparison(title = "Figure 1b: Means and Confidence Intervals for a Comparison")
 ```
@@ -86,7 +86,7 @@ IndependentSummary |> estimateMeans() |> name_rows(c("Level 1", "Level 2", "Leve
 
 Format and visualize the condition intervals.
 
-```{r,easi-case2-conditions}
+```{r,easi-case2-conditions, fig.alt="Confidence Intervals from Summary Statistics Input"}
 Conditions |> style_matrix(title = "Table 2a: Means and Confidence Intervals for Conditions")
 Conditions |> plot_conditions(title = "Figure 2a: Means and Confidence Intervals for Conditions")
 ```
@@ -99,7 +99,7 @@ construct(Level1, Level2, class = "bsm") |> estimateComparison() |> name_rows(c(
 
 Present the comparison in a formatted table and plot.
 
-```{r,easi-case2-comparison}
+```{r,easi-case2-comparison, fig.alt="Confidence Intervals from Summary Statistics Input"}
 Comparison |> style_matrix(title = "Table 2b: Means and Confidence Intervals for a Comparison")
 Comparison |> plot_comparison(title = "Figure 2b: Means and Confidence Intervals for a Comparison")
 ```

@@ -44,7 +44,7 @@ Conditions |> style_matrix(title = "Table 1a: Medians and Confidence Intervals f
 Conditions |> plot_conditions(title = "Figure 1a: Medians and Confidence Intervals for Conditions")
 ```
 
-![](figures/bc-med-case1-conditions-1.png)<!-- -->
+![Calculate Confidence Intervals from Medians, IQRs, and Sample Sizes](figures/bc-med-case1-conditions-1.png)<!-- -->
 
 Compute the comparison interval between two selected conditions.
 
@@ -74,7 +74,7 @@ Comparison |> style_matrix(title = "Table 1b: Medians and Confidence Intervals f
 Comparison |> plot_comparison(title = "Figure 1b: Medians and Confidence Intervals for a Comparison")
 ```
 
-![](figures/bc-med-case1-comparison-1.png)<!-- -->
+![Calculate Confidence Intervals from Medians, IQRs, and Sample Sizes](figures/bc-med-case1-comparison-1.png)<!-- -->
 
 ### Reconstruct Confidence Intervals from Rank-Test Statistics
 
@@ -108,7 +108,7 @@ Conditions |> style_matrix(title = "Table 2a: Medians and Confidence Intervals f
 Conditions |> plot_conditions(title = "Figure 2a: Medians and Confidence Intervals for the Conditions")
 ```
 
-![](figures/bc-med-case2-conditions-1.png)<!-- -->
+![Reconstruct Confidence Intervals from Rank-Test Statistics](figures/bc-med-case2-conditions-1.png)<!-- -->
 
 To reconstruct the confidence interval for the difference between the
 two medians, use the z statistic from the comparison.
@@ -139,4 +139,4 @@ Comparison |> style_matrix(title = "Table 2b: Medians and Confidence Intervals f
 Comparison |> plot_comparison(title = "Figure 2b: Medians and Confidence Intervals for the Comparison")
 ```
 
-![](figures/bc-med-case2-comparison-1.png)<!-- -->
+![Reconstruct Confidence Intervals from Rank-Test Statistics](figures/bc-med-case2-comparison-1.png)<!-- -->

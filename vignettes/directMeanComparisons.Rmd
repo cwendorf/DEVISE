@@ -43,7 +43,7 @@ rbind(Level1, Level2, Level3) |> name_rows(c("Level 1", "Level 2", "Level 3")) -
 
 Format the condition matrix and visualize the intervals.
 
-```{r,direct-case1-conditions}
+```{r,direct-case1-conditions, fig.alt="Estimates from a Single Source"}
 Conditions |> style_matrix(title = "Table 1a: Means and Confidence Intervals for Conditions")
 Conditions |> plot_conditions(title = "Figure 1a: Means and Confidence Intervals for Conditions")
 ```
@@ -57,7 +57,7 @@ rbind(Level1, Level2, Difference) |> name_rows(c("Level 1", "Level 2", "Comparis
 
 Present the comparison in a formatted table and plot.
 
-```{r,direct-case1-comparison}
+```{r,direct-case1-comparison, fig.alt="Estimates from a Single Source"}
 Comparison |> style_matrix(title = "Table 1b: Means and Confidence Intervals for a Comparison")
 Comparison |> plot_comparison(title = "Figure 1b: Means and Confidence Intervals for a Comparison")
 ```
@@ -75,7 +75,7 @@ rbind(Study1, Study2, Study3) |> name_rows(c("Study 1", "Study 2", "Study 3")) -
 
 Format and visualize results from multiple sources for comparison.
 
-```{r,direct-case2-studies}
+```{r,direct-case2-studies, fig.alt="Estimates from Multiple Studies"}
 Studies |> style_matrix(title = "Table 2: Means and Confidence Intervals Across Studies")
 Studies |> plot_conditions(title = "Figure 2: Means and Confidence Intervals Across Studies")
 ```

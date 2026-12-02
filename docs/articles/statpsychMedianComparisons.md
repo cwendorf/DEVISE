@@ -51,7 +51,7 @@ Conditions |> style_matrix(title = "Table 1a: Medians and Confidence Intervals f
 Conditions |> plot_conditions(title = "Figure 1a: Medians and Confidence Intervals for Conditions (Between-Subjects)")
 ```
 
-![](figures/sp-med-case1-conditions-1.png)<!-- -->
+![Calculate Confidence Intervals (Between-Subjects Data)](figures/sp-med-case1-conditions-1.png)<!-- -->
 
 Compute the comparison interval between two conditions.
 
@@ -81,7 +81,7 @@ Comparison |> style_matrix(title = "Table 1b: Medians and Confidence Intervals f
 Comparison |> plot_comparison(title = "Figure 1b: Medians and Confidence Intervals for a Comparison (Between-Subjects)")
 ```
 
-![](figures/sp-med-case1-comparison-1.png)<!-- -->
+![Calculate Confidence Intervals (Between-Subjects Data)](figures/sp-med-case1-comparison-1.png)<!-- -->
 
 ### Calculate Confidence Intervals (Within-Subjects Data)
 
@@ -118,7 +118,7 @@ Conditions |> style_matrix(title = "Table 2a: Medians and Confidence Intervals f
 Conditions |> plot_conditions(title = "Figure 2a: Medians and Confidence Intervals for Conditions (Within-Subjects)")
 ```
 
-![](figures/sp-med-case2-conditions-1.png)<!-- -->
+![Calculate Confidence Intervals (Within-Subjects Data)](figures/sp-med-case2-conditions-1.png)<!-- -->
 
 Compute the comparison interval between two levels using a
 paired-samples median difference.
@@ -149,4 +149,4 @@ Comparison |> style_matrix(title = "Table 2b: Medians and Confidence Intervals f
 Comparison |> plot_comparison(title = "Figure 2b: Medians and Confidence Intervals for a Comparison (Within-Subjects)")
 ```
 
-![](figures/sp-med-case2-comparison-1.png)<!-- -->
+![Calculate Confidence Intervals (Within-Subjects Data)](figures/sp-med-case2-comparison-1.png)<!-- -->

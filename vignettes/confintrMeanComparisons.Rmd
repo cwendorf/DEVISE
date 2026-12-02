@@ -53,7 +53,7 @@ rbind(Level1, Level2, Level3) |> name_rows(c("Level 1", "Level 2", "Level 3")) -
 
 Format and visualize the parametric confidence intervals.
 
-```{r,cr-case1-conditions}
+```{r,cr-case1-conditions, fig.alt="Parametric Confidence Intervals"}
 Conditions |> style_matrix(title = "Table 1a: Means and Parametric Confidence Intervals for Conditions")
 Conditions |> plot_conditions(title = "Figure 1a: Means and Parametric Confidence Intervals for Conditions")
 ```
@@ -67,7 +67,7 @@ rbind(Level1, Level2, Difference) |> name_rows(c("Level 1", "Level 2", "Comparis
 
 Present the parametric comparison results in tables and plots.
 
-```{r,cr-case1-comparison}
+```{r,cr-case1-comparison, fig.alt="Parametric Confidence Intervals"}
 Comparison |> style_matrix(title = "Table 1b: Means and Parametric Confidence Intervals for a Comparison")
 Comparison |> plot_comparison(title = "Figure 1b: Means and Parametric Confidence Intervals for a Comparison")
 ```
@@ -85,7 +85,7 @@ rbind(Level1, Level2, Level3) |> name_rows(c("Level 1", "Level 2", "Level 3")) -
 
 Format and visualize the bootstrap confidence intervals.
 
-```{r,cr-case2-conditions}
+```{r,cr-case2-conditions, fig.alt="Bootstrap Confidence Intervals"}
 Conditions |> style_matrix(title = "Table 2a: Means and Bootstrap Confidence Intervals for Conditions")
 Conditions |> plot_conditions(title = "Figure 2a: Means and Bootstrap Confidence Intervals for Conditions")
 ```
@@ -99,7 +99,7 @@ rbind(Level1, Level2, Difference) |> name_rows(c("Level 1", "Level 2", "Comparis
 
 Present the bootstrap comparison results in tables and plots.
 
-```{r,cr-case2-comparison}
+```{r,cr-case2-comparison, fig.alt="Bootstrap Confidence Intervals"}
 Comparison |> style_matrix(title = "Table 2b: Means and Bootstrap Confidence Intervals for a Comparison")
 Comparison |> plot_comparison(title = "Figure 2b: Means and Bootstrap Confidence Intervals for a Comparison")
 ```

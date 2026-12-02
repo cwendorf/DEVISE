@@ -51,7 +51,7 @@ Conditions |> style_matrix(title = "Table 1a: Means and Parametric Confidence In
 Conditions |> plot_conditions(title = "Figure 1a: Means and Parametric Confidence Intervals for Conditions")
 ```
 
-![](figures/cr-case1-conditions-1.png)<!-- -->
+![Parametric Confidence Intervals](figures/cr-case1-conditions-1.png)<!-- -->
 
 Use the parametric method to compare conditions.
 
@@ -81,7 +81,7 @@ Comparison |> style_matrix(title = "Table 1b: Means and Parametric Confidence In
 Comparison |> plot_comparison(title = "Figure 1b: Means and Parametric Confidence Intervals for a Comparison")
 ```
 
-![](figures/cr-case1-comparison-1.png)<!-- -->
+![Parametric Confidence Intervals](figures/cr-case1-comparison-1.png)<!-- -->
 
 ### Bootstrap Confidence Intervals
 
@@ -115,7 +115,7 @@ Conditions |> style_matrix(title = "Table 2a: Means and Bootstrap Confidence Int
 Conditions |> plot_conditions(title = "Figure 2a: Means and Bootstrap Confidence Intervals for Conditions")
 ```
 
-![](figures/cr-case2-conditions-1.png)<!-- -->
+![Bootstrap Confidence Intervals](figures/cr-case2-conditions-1.png)<!-- -->
 
 Use the bootstrap method to compare conditions.
 
@@ -145,4 +145,4 @@ Comparison |> style_matrix(title = "Table 2b: Means and Bootstrap Confidence Int
 Comparison |> plot_comparison(title = "Figure 2b: Means and Bootstrap Confidence Intervals for a Comparison")
 ```
 
-![](figures/cr-case2-comparison-1.png)<!-- -->
+![Bootstrap Confidence Intervals](figures/cr-case2-comparison-1.png)<!-- -->

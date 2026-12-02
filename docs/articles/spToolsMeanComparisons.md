@@ -43,7 +43,7 @@ Conditions |> style_matrix(title = "Table 1a: Means and Confidence Intervals for
 Conditions |> plot_conditions(title = "Figure 1a: Means and Confidence Intervals for Conditions")
 ```
 
-![](figures/sp-case1-conditions-1.png)<!-- -->
+![Confidence Intervals from Summary Statistics Input Using statpsych](figures/sp-case1-conditions-1.png)<!-- -->
 
 Compute the comparison interval between two conditions.
 
@@ -73,7 +73,7 @@ Comparison |> style_matrix(title = "Table 1b: Means and Confidence Intervals for
 Comparison |> plot_comparison(title = "Figure 1b: Means and Confidence Intervals for a Comparison")
 ```
 
-![](figures/sp-case1-comparison-1.png)<!-- -->
+![Confidence Intervals from Summary Statistics Input Using statpsych](figures/sp-case1-comparison-1.png)<!-- -->
 
 ### Confidence Intervals from Summary Statistics Input Using `statpsych` and `spTools`
 
@@ -105,7 +105,7 @@ Conditions |> style_matrix(title = "Table 2a: Means and Confidence Intervals for
 Conditions |> plot_conditions(title = "Figure 2a: Means and Confidence Intervals for Conditions")
 ```
 
-![](figures/sp-case2-conditions-1.png)<!-- -->
+![Confidence Intervals from Summary Statistics Input Using statpsych and spTools](figures/sp-case2-conditions-1.png)<!-- -->
 
 Compute the comparison intervals between two conditions.
 
@@ -134,4 +134,4 @@ Comparison |> style_matrix(title = "Table 2b: Means and Confidence Intervals for
 Comparison |> plot_comparison(title = "Figure 2b: Means and Confidence Intervals for a Comparison")
 ```
 
-![](figures/sp-case2-comparison-1.png)<!-- -->
+![Confidence Intervals from Summary Statistics Input Using statpsych and spTools](figures/sp-case2-comparison-1.png)<!-- -->

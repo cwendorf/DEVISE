@@ -45,7 +45,7 @@ Conditions |> style_matrix(title = "Table 1a: Means and Confidence Intervals for
 Conditions |> plot_conditions(title = "Figure 1a: Means and Confidence Intervals for Conditions")
 ```
 
-![](figures/bc-case1-conditions-1.png)<!-- -->
+![Calculate Confidence Intervals from Summary Statistics](figures/bc-case1-conditions-1.png)<!-- -->
 
 Compute the comparison interval between the two selected conditions.
 
@@ -75,7 +75,7 @@ Comparison |> style_matrix(title = "Table 1b: Means and Confidence Intervals for
 Comparison |> plot_comparison(title = "Figure 1b: Means and Confidence Intervals for a Comparison")
 ```
 
-![](figures/bc-case1-comparison-1.png)<!-- -->
+![Calculate Confidence Intervals from Summary Statistics](figures/bc-case1-comparison-1.png)<!-- -->
 
 ### Reconstruct Confidence Intervals from t Tests
 
@@ -109,7 +109,7 @@ Conditions |> style_matrix(title = "Table 2a: Means and Confidence Intervals for
 Conditions |> plot_conditions(title = "Figure 2a: Means and Confidence Intervals for the Conditions")
 ```
 
-![](figures/bc-case2-conditions-1.png)<!-- -->
+![Reconstruct Confidence Intervals from t Tests](figures/bc-case2-conditions-1.png)<!-- -->
 
 To reconstruct the confidence interval for the difference between the
 two means, we use the statistics from the comparison.
@@ -140,4 +140,4 @@ Comparison |> style_matrix(title = "Table 2b: Means and Confidence Intervals for
 Comparison |> plot_comparison(title = "Figure 2b: Means and Confidence Intervals for the Comparison")
 ```
 
-![](figures/bc-case2-comparison-1.png)<!-- -->
+![Reconstruct Confidence Intervals from t Tests](figures/bc-case2-comparison-1.png)<!-- -->

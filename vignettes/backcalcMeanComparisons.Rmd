@@ -45,7 +45,7 @@ rbind(Level1, Level2, Level3) |> name_rows(c("Level 1", "Level 2", "Level 3")) -
 
 Format and visualize the condition intervals.
 
-```{r,bc-case1-conditions}
+```{r,bc-case1-conditions, fig.alt="Calculate Confidence Intervals from Summary Statistics"}
 Conditions |> style_matrix(title = "Table 1a: Means and Confidence Intervals for Conditions")
 Conditions |> plot_conditions(title = "Figure 1a: Means and Confidence Intervals for Conditions")
 ```
@@ -59,7 +59,7 @@ rbind(Level1, Level2, Difference) |> name_rows(c("Level 1", "Level 2", "Comparis
 
 Present the comparison in a formatted table and plot.
 
-```{r,bc-case1-comparison}
+```{r,bc-case1-comparison, fig.alt="Calculate Confidence Intervals from Summary Statistics"}
 Comparison |> style_matrix(title = "Table 1b: Means and Confidence Intervals for a Comparison")
 Comparison |> plot_comparison(title = "Figure 1b: Means and Confidence Intervals for a Comparison")
 ```
@@ -76,7 +76,7 @@ rbind(Level1, Level2) |> name_rows(c("Level 1", "Level 2")) -> Conditions
 
 Format and visualize the condition intervals.
 
-```{r,bc-case2-conditions}
+```{r,bc-case2-conditions, fig.alt="Reconstruct Confidence Intervals from t Tests"}
 Conditions |> style_matrix(title = "Table 2a: Means and Confidence Intervals for the Conditions")
 Conditions |> plot_conditions(title = "Figure 2a: Means and Confidence Intervals for the Conditions")
 ```
@@ -90,7 +90,7 @@ rbind(Level1, Level2, Difference) |> name_rows(c("Level 1", "Level 2", "Comparis
 
 Present the comparison in a formatted table and plot.
 
-```{r,bc-case2-comparison}
+```{r,bc-case2-comparison, fig.alt="Reconstruct Confidence Intervals from t Tests"}
 Comparison |> style_matrix(title = "Table 2b: Means and Confidence Intervals for the Comparison")
 Comparison |> plot_comparison(title = "Figure 2b: Means and Confidence Intervals for the Comparison")
 ```

@@ -53,7 +53,7 @@ rbind(Level1, Level2, Level3) |> name_rows(c("Level 1", "Level 2", "Level 3")) -
 
 Format and visualize the condition intervals.
 
-```{r,sp-med-case1-conditions, fig.alt="Calculate Confidence Intervals (Between-Subjects Data)"}
+```{r,sp-med-case1-conditions}
 Conditions |> style_matrix(title = "Table 1a: Medians and Confidence Intervals for Conditions (Between-Subjects)")
 Conditions |> plot_conditions(title = "Figure 1a: Medians and Confidence Intervals for Conditions (Between-Subjects)")
 ```
@@ -67,7 +67,7 @@ rbind(Level1, Level3, Difference) |> name_rows(c("Level 1", "Level 3", "Comparis
 
 Present the comparison in a formatted table and plot.
 
-```{r,sp-med-case1-comparison, fig.alt="Calculate Confidence Intervals (Between-Subjects Data)"}
+```{r,sp-med-case1-comparison}
 Comparison |> style_matrix(title = "Table 1b: Medians and Confidence Intervals for a Comparison (Between-Subjects)")
 Comparison |> plot_comparison(title = "Figure 1b: Medians and Confidence Intervals for a Comparison (Between-Subjects)")
 ```
@@ -87,7 +87,7 @@ rbind(Level1, Level2, Level3) |> name_rows(c("Level 1", "Level 2", "Level 3")) -
 
 Format and visualize the condition intervals.
 
-```{r,sp-med-case2-conditions, fig.alt="Calculate Confidence Intervals (Within-Subjects Data)"}
+```{r,sp-med-case2-conditions}
 Conditions |> style_matrix(title = "Table 2a: Medians and Confidence Intervals for Conditions (Within-Subjects)")
 Conditions |> plot_conditions(title = "Figure 2a: Medians and Confidence Intervals for Conditions (Within-Subjects)")
 ```
@@ -101,7 +101,7 @@ rbind(Level1, Level3, Difference) |> name_rows(c("Level 1", "Level 3", "Comparis
 
 Present the comparison in a formatted table and plot.
 
-```{r,sp-med-case2-comparison, fig.alt="Calculate Confidence Intervals (Within-Subjects Data)"}
+```{r,sp-med-case2-comparison}
 Comparison |> style_matrix(title = "Table 2b: Medians and Confidence Intervals for a Comparison (Within-Subjects)")
 Comparison |> plot_comparison(title = "Figure 2b: Medians and Confidence Intervals for a Comparison (Within-Subjects)")
 ```

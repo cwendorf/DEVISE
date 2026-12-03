@@ -45,7 +45,7 @@ rbind(Level1, Level2, Level3) |> name_rows(c("Level 1", "Level 2", "Level 3")) -
 
 Format and visualize the condition intervals.
 
-```{r,bc-med-case1-conditions, fig.alt="Calculate Confidence Intervals from Medians, IQRs, and Sample Sizes"}
+```{r,bc-med-case1-conditions}
 Conditions |> style_matrix(title = "Table 1a: Medians and Confidence Intervals for Conditions")
 Conditions |> plot_conditions(title = "Figure 1a: Medians and Confidence Intervals for Conditions")
 ```
@@ -59,7 +59,7 @@ rbind(Level1, Level3, Difference) |> name_rows(c("Level 1", "Level 3", "Comparis
 
 Present the comparison in a formatted table and plot.
 
-```{r,bc-med-case1-comparison, fig.alt="Calculate Confidence Intervals from Medians, IQRs, and Sample Sizes"}
+```{r,bc-med-case1-comparison}
 Comparison |> style_matrix(title = "Table 1b: Medians and Confidence Intervals for a Comparison")
 Comparison |> plot_comparison(title = "Figure 1b: Medians and Confidence Intervals for a Comparison")
 ```
@@ -76,7 +76,7 @@ rbind(Level1, Level2) |> name_rows(c("Level 1", "Level 2")) -> Conditions
 
 Format and visualize the condition intervals.
 
-```{r,bc-med-case2-conditions, fig.alt="Reconstruct Confidence Intervals from Rank-Test Statistics"}
+```{r,bc-med-case2-conditions}
 Conditions |> style_matrix(title = "Table 2a: Medians and Confidence Intervals for the Conditions")
 Conditions |> plot_conditions(title = "Figure 2a: Medians and Confidence Intervals for the Conditions")
 ```
@@ -90,7 +90,7 @@ rbind(Level1, Level2, Difference) |> name_rows(c("Level 1", "Level 2", "Comparis
 
 Present the comparison in a formatted table and plot.
 
-```{r,bc-med-case2-comparison, fig.alt="Reconstruct Confidence Intervals from Rank-Test Statistics"}
+```{r,bc-med-case2-comparison}
 Comparison |> style_matrix(title = "Table 2b: Medians and Confidence Intervals for the Comparison")
 Comparison |> plot_comparison(title = "Figure 2b: Medians and Confidence Intervals for the Comparison")
 ```

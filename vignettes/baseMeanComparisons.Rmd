@@ -50,7 +50,7 @@ rbind(Level1, Level2, Level3) |> name_rows(c("Level 1", "Level 2", "Level 3")) -
 
 Format the conditions matrix and visualize the confidence intervals.
 
-```{r,base-case1-conditions, fig.alt="Confidence Intervals from Raw Data"}
+```{r,base-case1-conditions}
 Conditions |> style_matrix(title = "Table 1a: Means and Confidence Intervals for Conditions")
 Conditions |> plot_conditions(title = "Figure 1a: Means and Confidence Intervals for Conditions")
 ```
@@ -64,7 +64,7 @@ rbind(Level1, Level2, Difference) |> name_rows(c("Level 1", "Level 2", "Comparis
 
 Present the comparison in a formatted table and plot.
 
-```{r,base-case1-comparison, fig.alt="Confidence Intervals from Raw Data"}
+```{r,base-case1-comparison}
 Comparison |> style_matrix(title = "Table 1b: Means and Confidence Intervals for a Comparison")
 Comparison |> plot_comparison(title = "Figure 1b: Means and Confidence Intervals for a Comparison")
 ```

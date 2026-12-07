@@ -6,21 +6,12 @@
 
 `DEVISE` is a companion toolkit for working with other packages that focus on statistical estimation. Where other packages provide high-accuracy confidence intervals for a wide variety of statistics, `DEVISE` handles the pre-processing of data (extraction of data, calculation of descriptives) and post-processing of results into more accessible and readable formats (such as summary tables and comparison plots) all using a pipe-friendly framework.
 
-### Installation
+### Usage
 
-This package is not currently available on CRAN. It can be installed directly from GitHub:
+This package includes the following documentation:
 
-``` r
-if (!requireNamespace("remotes", quietly = TRUE)) install.packages("remotes")
-remotes::install_github("cwendorf/DEVISE")
-library(DEVISE)
-```
-
-If you prefer not to install the package, you can load the current functions directly:
-
-```r
-source("https://raw.githubusercontent.com/cwendorf/DEVISE/main/source-DEVISE.R")
-```
+- [Reference](./reference/README.md): Documentation for all exported functions, including usage, arguments, return values, and examples.
+- [Articles](./articles/README.md): Examples demonstrating how to use `DEVISE` directly and in conjunction with other packages.
 
 ### Citation
 

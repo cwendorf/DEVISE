@@ -1,4 +1,5 @@
-# [`DEVISE`](https://github.com/cwendorf/DEVISE/)
+Median Comparisons with statpsych
+================
 
 ## Median Comparisons with `statpsych`
 
@@ -6,8 +7,10 @@ This vignette demonstrates median confidence-interval workflows using
 `statpsych`, with parallel examples for between-subjects and
 within-subjects designs.
 
-- [Calculate Confidence Intervals (Between-Subjects Data)](#calculate-confidence-intervals-(between-subjects-data))
-- [Calculate Confidence Intervals (Within-Subjects Data)](#calculate-confidence-intervals-(within-subjects-data))
+- [Calculate Confidence Intervals (Between-Subjects
+  Data)](#calculate-confidence-intervals-(between-subjects-data))
+- [Calculate Confidence Intervals (Within-Subjects
+  Data)](#calculate-confidence-intervals-(within-subjects-data))
 
 ------------------------------------------------------------------------
 
@@ -36,7 +39,6 @@ Format and visualize the condition intervals.
 Conditions |> style_matrix(title = "Table 1a: Medians and Confidence Intervals for Conditions (Between-Subjects)")
 ```
 
-
     Table 1a: Medians and Confidence Intervals for Conditions (Between-Subjects) 
 
     ---------------------------------------- 
@@ -51,7 +53,7 @@ Conditions |> style_matrix(title = "Table 1a: Medians and Confidence Intervals f
 Conditions |> plot_conditions(title = "Figure 1a: Medians and Confidence Intervals for Conditions (Between-Subjects)")
 ```
 
-![Calculate Confidence Intervals (Between-Subjects Data)](figures/sp-med-case1-conditions-1.png)<!-- -->
+![](figures/sp-med-case1-conditions-1.png)<!-- -->
 
 Compute the comparison interval between two conditions.
 
@@ -66,7 +68,6 @@ Present the comparison in a formatted table and plot.
 Comparison |> style_matrix(title = "Table 1b: Medians and Confidence Intervals for a Comparison (Between-Subjects)")
 ```
 
-
     Table 1b: Medians and Confidence Intervals for a Comparison (Between-Subjects) 
 
     ------------------------------------------- 
@@ -74,14 +75,14 @@ Comparison |> style_matrix(title = "Table 1b: Medians and Confidence Intervals f
     ------------------------------------------- 
     Level 1         7.350      6.100      8.100
     Level 3        10.250      8.000     11.900
-    Comparison     10.250      1.032      4.768 
+    Comparison      2.900      1.032      4.768 
     ------------------------------------------- 
 
 ``` r
 Comparison |> plot_comparison(title = "Figure 1b: Medians and Confidence Intervals for a Comparison (Between-Subjects)")
 ```
 
-![Calculate Confidence Intervals (Between-Subjects Data)](figures/sp-med-case1-comparison-1.png)<!-- -->
+![](figures/sp-med-case1-comparison-1.png)<!-- -->
 
 ### Calculate Confidence Intervals (Within-Subjects Data)
 
@@ -103,7 +104,6 @@ Format and visualize the condition intervals.
 Conditions |> style_matrix(title = "Table 2a: Medians and Confidence Intervals for Conditions (Within-Subjects)")
 ```
 
-
     Table 2a: Medians and Confidence Intervals for Conditions (Within-Subjects) 
 
     ---------------------------------------- 
@@ -118,7 +118,7 @@ Conditions |> style_matrix(title = "Table 2a: Medians and Confidence Intervals f
 Conditions |> plot_conditions(title = "Figure 2a: Medians and Confidence Intervals for Conditions (Within-Subjects)")
 ```
 
-![Calculate Confidence Intervals (Within-Subjects Data)](figures/sp-med-case2-conditions-1.png)<!-- -->
+![](figures/sp-med-case2-conditions-1.png)<!-- -->
 
 Compute the comparison interval between two levels using a
 paired-samples median difference.
@@ -134,7 +134,6 @@ Present the comparison in a formatted table and plot.
 Comparison |> style_matrix(title = "Table 2b: Medians and Confidence Intervals for a Comparison (Within-Subjects)")
 ```
 
-
     Table 2b: Medians and Confidence Intervals for a Comparison (Within-Subjects) 
 
     ------------------------------------------- 
@@ -142,11 +141,11 @@ Comparison |> style_matrix(title = "Table 2b: Medians and Confidence Intervals f
     ------------------------------------------- 
     Level 1         7.350      6.100      8.100
     Level 3        10.250      8.000     11.900
-    Comparison     10.250      1.944      3.856 
+    Comparison      2.900      1.944      3.856 
     ------------------------------------------- 
 
 ``` r
 Comparison |> plot_comparison(title = "Figure 2b: Medians and Confidence Intervals for a Comparison (Within-Subjects)")
 ```
 
-![Calculate Confidence Intervals (Within-Subjects Data)](figures/sp-med-case2-comparison-1.png)<!-- -->
+![](figures/sp-med-case2-comparison-1.png)<!-- -->

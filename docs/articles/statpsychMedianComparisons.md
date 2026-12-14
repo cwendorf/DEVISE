@@ -1,5 +1,4 @@
-Median Comparisons with statpsych
-================
+# [`DEVISE`](https://github.com/cwendorf/DEVISE/)
 
 ## Median Comparisons with `statpsych`
 

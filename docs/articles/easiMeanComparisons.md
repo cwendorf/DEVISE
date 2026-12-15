@@ -3,15 +3,16 @@
 ## Mean Comparisons with `EASI`
 
 This vignette demonstrates two workflows with EASI: one using raw data
-and one using summary statistics. Each workflow follows the same pattern
-of building condition intervals, then generating a comparison.
+and one using summary statistics.
 
-- [Confidence Intervals from Raw Data Input](#confidence-intervals-from-raw-data-input)
-- [Confidence Intervals from Summary Statistics Input](#confidence-intervals-from-summary-statistics-input)
+- [Calculate Confidence Intervals from Raw Data](#calculate-confidence-intervals-from-raw-data) 
+- [Calculate Confidence Intervals from Summary Statistics](#calculate-confidence-intervals-from-summary-statistics)
 
 ------------------------------------------------------------------------
 
-### Confidence Intervals from Raw Data Input
+### Calculate Confidence Intervals from Raw Data
+
+#### Analyses of the Conditions
 
 Create a factor and outcome vector for the raw-data workflow.
 
@@ -32,7 +33,6 @@ Format and visualize the condition intervals.
 Conditions |> style_matrix(title = "Table 1a: Means and Confidence Intervals for Conditions")
 ```
 
-
     Table 1a: Means and Confidence Intervals for Conditions 
 
     -------------------------------------------------------------- 
@@ -47,7 +47,9 @@ Conditions |> style_matrix(title = "Table 1a: Means and Confidence Intervals for
 Conditions |> plot_conditions(title = "Figure 1a: Means and Confidence Intervals for Conditions")
 ```
 
-![Confidence Intervals from Raw Data Input](figures/easi-case1-conditions-1.png)<!-- -->
+![](figures/easi-case1-conditions-1.png)<!-- -->
+
+#### Analyses of a Comparison
 
 Estimate the comparison intervals for the selected conditions.
 
@@ -60,7 +62,6 @@ Present the comparison in a formatted table and plot.
 ``` r
 Comparison |> style_matrix(title = "Table 1b: Means and Confidence Intervals for a Comparison")
 ```
-
 
     Table 1b: Means and Confidence Intervals for a Comparison 
 
@@ -76,9 +77,11 @@ Comparison |> style_matrix(title = "Table 1b: Means and Confidence Intervals for
 Comparison |> plot_comparison(title = "Figure 1b: Means and Confidence Intervals for a Comparison")
 ```
 
-![Confidence Intervals from Raw Data Input](figures/easi-case1-comparison-1.png)<!-- -->
+![](figures/easi-case1-comparison-1.png)<!-- -->
 
-### Confidence Intervals from Summary Statistics Input
+### Calculate Confidence Intervals from Summary Statistics
+
+#### Analyses of the Conditions
 
 Provide summary statistics to demonstrate the summary-input workflow.
 
@@ -101,7 +104,6 @@ Format and visualize the condition intervals.
 Conditions |> style_matrix(title = "Table 2a: Means and Confidence Intervals for Conditions")
 ```
 
-
     Table 2a: Means and Confidence Intervals for Conditions 
 
     -------------------------------------------------------------- 
@@ -116,7 +118,9 @@ Conditions |> style_matrix(title = "Table 2a: Means and Confidence Intervals for
 Conditions |> plot_conditions(title = "Figure 2a: Means and Confidence Intervals for Conditions")
 ```
 
-![Confidence Intervals from Summary Statistics Input](figures/easi-case2-conditions-1.png)<!-- -->
+![](figures/easi-case2-conditions-1.png)<!-- -->
+
+#### Analyses of a Comparison
 
 Compute the comparison interval for the summary-input workflow.
 
@@ -129,7 +133,6 @@ Present the comparison in a formatted table and plot.
 ``` r
 Comparison |> style_matrix(title = "Table 2b: Means and Confidence Intervals for a Comparison")
 ```
-
 
     Table 2b: Means and Confidence Intervals for a Comparison 
 
@@ -145,4 +148,4 @@ Comparison |> style_matrix(title = "Table 2b: Means and Confidence Intervals for
 Comparison |> plot_comparison(title = "Figure 2b: Means and Confidence Intervals for a Comparison")
 ```
 
-![Confidence Intervals from Summary Statistics Input](figures/easi-case2-comparison-1.png)<!-- -->
+![](figures/easi-case2-comparison-1.png)<!-- -->

@@ -24,7 +24,8 @@ library(backcalc)
 
 ## Mean Comparisons with `backcalc`
 
-This vignette demonstrates a mean comparison workflow using `backcalc` to derive summary statistics and `DEVISE` to format and plot the results. In each case, the steps progress from computing condition intervals to a final comparison.
+This vingette shows how to use `backcalc` to infer confidence intervals from summary statistics and from incomplete study statistics, and then use `DEVISE` to format and plot the results.
+
 
 ```{r toc, echo=FALSE}
 knitr::current_input() |> revised_toc(base_level = 3, toc_depth = 1)
@@ -33,6 +34,8 @@ knitr::current_input() |> revised_toc(base_level = 3, toc_depth = 1)
 ---
 
 ### Calculate Confidence Intervals from Summary Statistics
+
+#### Analyses of the Conditions
 
 Use backcalc to compute confidence intervals for each condition from summary statistics.
 
@@ -50,6 +53,8 @@ Conditions |> style_matrix(title = "Table 1a: Means and Confidence Intervals for
 Conditions |> plot_conditions(title = "Figure 1a: Means and Confidence Intervals for Conditions")
 ```
 
+#### Analyses of a Comparison
+
 Compute the comparison interval between the two selected conditions.
 
 ```{r}
@@ -64,7 +69,9 @@ Comparison |> style_matrix(title = "Table 1b: Means and Confidence Intervals for
 Comparison |> plot_comparison(title = "Figure 1b: Means and Confidence Intervals for a Comparison")
 ```
 
-### Reconstruct Confidence Intervals from t Tests
+### Reconstruct Confidence Intervals from Study Statistics
+
+#### Analyses of the Conditions
 
 Suppose a study reports two one-sample t tests against zero for two conditions but does not report confidence intervals. The study reports means and the resulting test statistics and degrees of freedom.
 
@@ -80,6 +87,8 @@ Format and visualize the condition intervals.
 Conditions |> style_matrix(title = "Table 2a: Means and Confidence Intervals for the Conditions")
 Conditions |> plot_conditions(title = "Figure 2a: Means and Confidence Intervals for the Conditions")
 ```
+
+#### Analyses of a Comparison
 
 To reconstruct the confidence interval for the difference between the two means, we use the statistics from the comparison.
 

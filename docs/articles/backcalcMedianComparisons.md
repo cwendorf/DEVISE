@@ -3,25 +3,25 @@
 ## Median Comparisons with `backcalc`
 
 This vignette demonstrates a median comparison workflow using `backcalc`
-to derive interval estimates and `DEVISE` to format and plot the
-results.
+to derive interval estimates from summary and study statistics and
+`DEVISE` to format and plot the results.
 
-- [Calculate Confidence Intervals from Medians, IQRs, and Sample
-  Sizes](#calculate-confidence-intervals-from-medians,-iqrs,-and-sample-sizes)
-- [Reconstruct Confidence Intervals from Rank-Test
-  Statistics](#reconstruct-confidence-intervals-from-rank-test-statistics)
+- [Calculate Confidence Intervals from Summary Statistics](#calculate-confidence-intervals-from-summary-statistics)
+- [Reconstruct Confidence Intervals from Study Statistics](#reconstruct-confidence-intervals-from-study-statistics)
 
 ------------------------------------------------------------------------
 
-### Calculate Confidence Intervals from Medians, IQRs, and Sample Sizes
+### Calculate Confidence Intervals from Summary Statistics
+
+#### Analyses of the Conditions
 
 Use backcalc to compute confidence intervals for each condition from
 median-based summary statistics.
 
 ``` r
-backcalc_medians(mdn = 7.800, iqr = 2.400, n = 24) |> extract_intervals() -> Level1
-backcalc_medians(mdn = 9.100, iqr = 2.800, n = 24) |> extract_intervals() -> Level2
-backcalc_medians(mdn = 10.400, iqr = 3.000, n = 24) |> extract_intervals() -> Level3
+backcalc_medians(mdn = 7.350, iqr = 1.000, n = 10) |> extract_intervals() -> Level1
+backcalc_medians(mdn = 9.100, iqr = 1.575, n = 10) |> extract_intervals() -> Level2
+backcalc_medians(mdn = 10.250, iqr = 1.850, n = 10) |> extract_intervals() -> Level3
 rbind(Level1, Level2, Level3) |> name_rows(c("Level 1", "Level 2", "Level 3")) -> Conditions
 ```
 
@@ -36,9 +36,9 @@ Conditions |> style_matrix(title = "Table 1a: Medians and Confidence Intervals f
     ---------------------------------------- 
               Estimate         LL         UL 
     ---------------------------------------- 
-    Level 1      7.800      7.088      8.512
-    Level 2      9.100      8.270      9.930
-    Level 3     10.400      9.510     11.290 
+    Level 1      7.350      6.891      7.809
+    Level 2      9.100      8.376      9.824
+    Level 3     10.250      9.400     11.100 
     ---------------------------------------- 
 
 ``` r
@@ -47,10 +47,12 @@ Conditions |> plot_conditions(title = "Figure 1a: Medians and Confidence Interva
 
 ![](figures/bc-med-case1-conditions-1.png)<!-- -->
 
+#### Analyses of a Comparison
+
 Compute the comparison interval between two selected conditions.
 
 ``` r
-backcalc_medians(mdn = c(10.400, 7.800), iqr = c(3.000, 2.400), n = c(24, 24)) |> extract_intervals() -> Difference
+backcalc_medians(mdn = c(10.250, 7.350), iqr = c(2.400, 1.200), n = c(10, 10)) |> extract_intervals() -> Difference
 rbind(Level1, Level3, Difference) |> name_rows(c("Level 1", "Level 3", "Comparison")) -> Comparison
 ```
 
@@ -65,9 +67,9 @@ Comparison |> style_matrix(title = "Table 1b: Medians and Confidence Intervals f
     ------------------------------------------- 
                  Estimate         LL         UL 
     ------------------------------------------- 
-    Level 1         7.800      7.088      8.512
-    Level 3        10.400      9.510     11.290
-    Comparison      2.600      1.461      3.739 
+    Level 1         7.350      6.891      7.809
+    Level 3        10.250      9.400     11.100
+    Comparison      2.900      1.667      4.133 
     ------------------------------------------- 
 
 ``` r
@@ -76,7 +78,9 @@ Comparison |> plot_comparison(title = "Figure 1b: Medians and Confidence Interva
 
 ![](figures/bc-med-case1-comparison-1.png)<!-- -->
 
-### Reconstruct Confidence Intervals from Rank-Test Statistics
+### Reconstruct Confidence Intervals from Study Statistics
+
+#### Analyses of the Conditions
 
 Suppose a study reports two one-sample rank-test statistics against zero
 for two conditions but does not report confidence intervals. The study
@@ -108,6 +112,8 @@ Conditions |> plot_conditions(title = "Figure 2a: Medians and Confidence Interva
 ```
 
 ![](figures/bc-med-case2-conditions-1.png)<!-- -->
+
+#### Analyses of a Comparison
 
 To reconstruct the confidence interval for the difference between the
 two medians, use the z statistic from the comparison.

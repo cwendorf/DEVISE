@@ -6,12 +6,12 @@ This vignette demonstrates two approaches: `statpsych` functions alone,
 and a combined `statpsych` + `spTools` workflow. Each approach computes
 condition intervals and then a direct comparison.
 
-- [Confidence Intervals from Summary Statistics Input Using `statpsych`](#confidence-intervals-from-summary-statistics-input-using-%60statpsych%60)
-- [Confidence Intervals from Summary Statistics Input Using `statpsych` and `spTools`](#confidence-intervals-from-summary-statistics-input-using-%60statpsych%60-and-%60sptools%60)
+- [Confidence Intervals from Summary Statistics Input Using statpsych](#confidence-intervals-from-summary-statistics-input-using-statpsych)
+- [Confidence Intervals from Summary Statistics Input Using statpsych and spTools](#confidence-intervals-from-summary-statistics-input-using-statpsych-and-sptools)
 
 ------------------------------------------------------------------------
 
-### Confidence Intervals from Summary Statistics Input Using `statpsych`
+### Confidence Intervals from Summary Statistics Input Using statpsych
 
 Compute condition intervals using `statpsych` functions.
 
@@ -75,7 +75,7 @@ Comparison |> plot_comparison(title = "Figure 1b: Means and Confidence Intervals
 
 ![Confidence Intervals from Summary Statistics Input Using statpsych](figures/sp-case1-comparison-1.png)<!-- -->
 
-### Confidence Intervals from Summary Statistics Input Using `statpsych` and `spTools`
+### Confidence Intervals from Summary Statistics Input Using statpsych and spTools
 
 Compute condition intervals using vectorized functions from `statpsych`
 and `spTools`.

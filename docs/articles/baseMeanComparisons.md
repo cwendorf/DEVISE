@@ -3,15 +3,16 @@
 ## Mean Comparisons with Base R
 
 This vignette walks through a complete mean comparison workflow using
-Base R for data entry and `DEVISE` for interval extraction and
-visualization. Each step builds on the previous one, ending with a
-comparison table and plot.
+Base R for data entry and interval computation, with `DEVISE` for
+interval extraction and visualization.
 
-- [Confidence Intervals from Raw Data](#confidence-intervals-from-raw-data)
+- [Calculate Confidence Intervals from Raw Data](#calculate-confidence-intervals-from-raw-data)
 
 ------------------------------------------------------------------------
 
-### Confidence Intervals from Raw Data
+### Calculate Confidence Intervals from Raw Data
+
+#### Analyses of the Conditions
 
 Create a simple factor and outcome vector that will be used to compute
 condition-specific statistics.
@@ -37,7 +38,6 @@ Format the conditions matrix and visualize the confidence intervals.
 Conditions |> style_matrix(title = "Table 1a: Means and Confidence Intervals for Conditions")
 ```
 
-
     Table 1a: Means and Confidence Intervals for Conditions 
 
     ---------------------------------------- 
@@ -52,10 +52,12 @@ Conditions |> style_matrix(title = "Table 1a: Means and Confidence Intervals for
 Conditions |> plot_conditions(title = "Figure 1a: Means and Confidence Intervals for Conditions")
 ```
 
-![Confidence Intervals from Raw Data](figures/base-case1-conditions-1.png)<!-- -->
+![](figures/base-case1-conditions-1.png)<!-- -->
+
+#### Analyses of a Comparison
 
 Compute the comparison interval between the two selected conditions
-directly in `t.test()`.
+directly.
 
 ``` r
 (Outcome ~ Factor) |> filter_rows(Factor == c("Level1", "Level2")) |>  t.test() |> extract_intervals() -> Difference
@@ -67,7 +69,6 @@ Present the comparison in a formatted table and plot.
 ``` r
 Comparison |> style_matrix(title = "Table 1b: Means and Confidence Intervals for a Comparison")
 ```
-
 
     Table 1b: Means and Confidence Intervals for a Comparison 
 
@@ -83,4 +84,4 @@ Comparison |> style_matrix(title = "Table 1b: Means and Confidence Intervals for
 Comparison |> plot_comparison(title = "Figure 1b: Means and Confidence Intervals for a Comparison")
 ```
 
-![Confidence Intervals from Raw Data](figures/base-case1-comparison-1.png)<!-- -->
+![](figures/base-case1-comparison-1.png)<!-- -->

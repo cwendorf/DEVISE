@@ -24,7 +24,7 @@ library(confintr)
 
 ## Mean Comparisons with `confintr`
 
-This vignette illustrates a mean comparison workflow using the confintr package to compute intervals and `DEVISE` to format and plot results. The steps move from condition intervals to the final comparison display.
+This vignette uses `confintr` to calculate parametric and bootstrap confidence intervals for means from raw data, and `DEVISE` to format and plot the results.
 
 ```{r toc, echo=FALSE}
 knitr::current_input() |> revised_toc(base_level = 3, toc_depth = 1)
@@ -32,7 +32,9 @@ knitr::current_input() |> revised_toc(base_level = 3, toc_depth = 1)
 
 ---
 
-### Parametric Confidence Intervals
+### Calculate Parametric Confidence Intervals from Raw Data
+
+#### Analyses of the Conditions
 
 Create a dataset for confidence interval analysis.
 
@@ -58,6 +60,8 @@ Conditions |> style_matrix(title = "Table 1a: Means and Parametric Confidence In
 Conditions |> plot_conditions(title = "Figure 1a: Means and Parametric Confidence Intervals for Conditions")
 ```
 
+#### Analyses of a Comparison
+
 Use the parametric method to compare conditions.
 
 ```{r}
@@ -72,7 +76,9 @@ Comparison |> style_matrix(title = "Table 1b: Means and Parametric Confidence In
 Comparison |> plot_comparison(title = "Figure 1b: Means and Parametric Confidence Intervals for a Comparison")
 ```
 
-### Bootstrap Confidence Intervals
+### Calculate Bootstrap Confidence Intervals from Raw Data
+
+#### Analyses of the Conditions
 
 Use `confintr` with bootstrap methods for each condition.
 
@@ -89,6 +95,8 @@ Format and visualize the bootstrap confidence intervals.
 Conditions |> style_matrix(title = "Table 2a: Means and Bootstrap Confidence Intervals for Conditions")
 Conditions |> plot_conditions(title = "Figure 2a: Means and Bootstrap Confidence Intervals for Conditions")
 ```
+
+#### Analyses of a Comparison
 
 Use the bootstrap method to compare conditions.
 

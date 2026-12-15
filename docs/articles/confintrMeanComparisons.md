@@ -2,16 +2,18 @@
 
 ## Mean Comparisons with `confintr`
 
-This vignette illustrates a mean comparison workflow using the confintr
-package to compute intervals and `DEVISE` to format and plot results.
-The steps move from condition intervals to the final comparison display.
+This vignette uses `confintr` to calculate parametric and bootstrap
+confidence intervals for means from raw data, and `DEVISE` to format and
+plot the results.
 
-- [Parametric Confidence Intervals](#parametric-confidence-intervals)
-- [Bootstrap Confidence Intervals](#bootstrap-confidence-intervals)
+- [Calculate Parametric Confidence Intervals from Raw Data](#calculate-parametric-confidence-intervals-from-raw-data)
+- [Calculate Bootstrap Confidence Intervals from Raw Data](#calculate-bootstrap-confidence-intervals-from-raw-data)
 
 ------------------------------------------------------------------------
 
-### Parametric Confidence Intervals
+### Calculate Parametric Confidence Intervals from Raw Data
+
+#### Analyses of the Conditions
 
 Create a dataset for confidence interval analysis.
 
@@ -36,7 +38,6 @@ Format and visualize the parametric confidence intervals.
 Conditions |> style_matrix(title = "Table 1a: Means and Parametric Confidence Intervals for Conditions")
 ```
 
-
     Table 1a: Means and Parametric Confidence Intervals for Conditions 
 
     ---------------------------------------- 
@@ -51,7 +52,9 @@ Conditions |> style_matrix(title = "Table 1a: Means and Parametric Confidence In
 Conditions |> plot_conditions(title = "Figure 1a: Means and Parametric Confidence Intervals for Conditions")
 ```
 
-![Parametric Confidence Intervals](figures/cr-case1-conditions-1.png)<!-- -->
+![](figures/cr-case1-conditions-1.png)<!-- -->
+
+#### Analyses of a Comparison
 
 Use the parametric method to compare conditions.
 
@@ -65,7 +68,6 @@ Present the parametric comparison results in tables and plots.
 ``` r
 Comparison |> style_matrix(title = "Table 1b: Means and Parametric Confidence Intervals for a Comparison")
 ```
-
 
     Table 1b: Means and Parametric Confidence Intervals for a Comparison 
 
@@ -81,9 +83,11 @@ Comparison |> style_matrix(title = "Table 1b: Means and Parametric Confidence In
 Comparison |> plot_comparison(title = "Figure 1b: Means and Parametric Confidence Intervals for a Comparison")
 ```
 
-![Parametric Confidence Intervals](figures/cr-case1-comparison-1.png)<!-- -->
+![](figures/cr-case1-comparison-1.png)<!-- -->
 
-### Bootstrap Confidence Intervals
+### Calculate Bootstrap Confidence Intervals from Raw Data
+
+#### Analyses of the Conditions
 
 Use `confintr` with bootstrap methods for each condition.
 
@@ -100,22 +104,23 @@ Format and visualize the bootstrap confidence intervals.
 Conditions |> style_matrix(title = "Table 2a: Means and Bootstrap Confidence Intervals for Conditions")
 ```
 
-
     Table 2a: Means and Bootstrap Confidence Intervals for Conditions 
 
     ---------------------------------------- 
               Estimate         LL         UL 
     ---------------------------------------- 
-    Level 1      8.000      6.994      9.006
-    Level 2     11.000      8.968     12.373
-    Level 3     12.000     10.321     14.032 
+    Level 1      8.000      6.994      9.043
+    Level 2     11.000      8.973     12.413
+    Level 3     12.000     10.348     14.032 
     ---------------------------------------- 
 
 ``` r
 Conditions |> plot_conditions(title = "Figure 2a: Means and Bootstrap Confidence Intervals for Conditions")
 ```
 
-![Bootstrap Confidence Intervals](figures/cr-case2-conditions-1.png)<!-- -->
+![](figures/cr-case2-conditions-1.png)<!-- -->
+
+#### Analyses of a Comparison
 
 Use the bootstrap method to compare conditions.
 
@@ -130,19 +135,18 @@ Present the bootstrap comparison results in tables and plots.
 Comparison |> style_matrix(title = "Table 2b: Means and Bootstrap Confidence Intervals for a Comparison")
 ```
 
-
     Table 2b: Means and Bootstrap Confidence Intervals for a Comparison 
 
     ------------------------------------------- 
                  Estimate         LL         UL 
     ------------------------------------------- 
-    Level 1         8.000      6.994      9.006
-    Level 2        11.000      8.968     12.373
-    Comparison      3.000      1.041      4.622 
+    Level 1         8.000      6.994      9.043
+    Level 2        11.000      8.973     12.413
+    Comparison      3.000      1.116      4.649 
     ------------------------------------------- 
 
 ``` r
 Comparison |> plot_comparison(title = "Figure 2b: Means and Bootstrap Confidence Intervals for a Comparison")
 ```
 
-![Bootstrap Confidence Intervals](figures/cr-case2-comparison-1.png)<!-- -->
+![](figures/cr-case2-comparison-1.png)<!-- -->

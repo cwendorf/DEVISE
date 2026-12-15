@@ -22,7 +22,7 @@ library(DEVISE)
 
 ## Mean Comparisons with Base R
 
-This vignette walks through a complete mean comparison workflow using Base R for data entry and `DEVISE` for interval extraction and visualization. Each step builds on the previous one, ending with a comparison table and plot.
+This vignette walks through a complete mean comparison workflow using Base R for data entry and interval computation, with `DEVISE` for interval extraction and visualization.
 
 ```{r toc, echo=FALSE}
 knitr::current_input() |> revised_toc(base_level = 3, toc_depth = 1)
@@ -30,7 +30,9 @@ knitr::current_input() |> revised_toc(base_level = 3, toc_depth = 1)
 
 ---
 
-### Confidence Intervals from Raw Data
+### Calculate Confidence Intervals from Raw Data
+
+#### Analyses of the Conditions
 
 Create a simple factor and outcome vector that will be used to compute condition-specific statistics.
 
@@ -55,7 +57,9 @@ Conditions |> style_matrix(title = "Table 1a: Means and Confidence Intervals for
 Conditions |> plot_conditions(title = "Figure 1a: Means and Confidence Intervals for Conditions")
 ```
 
-Compute the comparison interval between the two selected conditions directly in `t.test()`.
+#### Analyses of a Comparison
+
+Compute the comparison interval between the two selected conditions directly.
 
 ```{r}
 (Outcome ~ Factor) |> filter_rows(Factor == c("Level1", "Level2")) |>  t.test() |> extract_intervals() -> Difference

@@ -6,14 +6,14 @@ This vignette demonstrates median confidence-interval workflows using
 `statpsych`, with parallel examples for between-subjects and
 within-subjects designs.
 
-- [Calculate Confidence Intervals (Between-Subjects
-  Data)](#calculate-confidence-intervals-(between-subjects-data))
-- [Calculate Confidence Intervals (Within-Subjects
-  Data)](#calculate-confidence-intervals-(within-subjects-data))
+- [Calculate Confidence Intervals for Between-Subjects Data](#calculate-confidence-intervals-for-between-subjects-data)
+- [Calculate Confidence Intervals for Within-Subjects Data](#calculate-confidence-intervals-for-within-subjects-data)
 
 ------------------------------------------------------------------------
 
-### Calculate Confidence Intervals (Between-Subjects Data)
+### Calculate Confidence Intervals for Between-Subjects Data
+
+#### Analyses of the Conditions
 
 Enter the data.
 
@@ -54,6 +54,8 @@ Conditions |> plot_conditions(title = "Figure 1a: Medians and Confidence Interva
 
 ![](figures/sp-med-case1-conditions-1.png)<!-- -->
 
+#### Analyses of a Comparison
+
 Compute the comparison interval between two conditions.
 
 ``` r
@@ -83,7 +85,9 @@ Comparison |> plot_comparison(title = "Figure 1b: Medians and Confidence Interva
 
 ![](figures/sp-med-case1-comparison-1.png)<!-- -->
 
-### Calculate Confidence Intervals (Within-Subjects Data)
+### Calculate Confidence Intervals for Within-Subjects Data
+
+#### Analyses of the Conditions
 
 Using the same observed values, now assume the data represents repeated
 measurements from the same participants across levels.
@@ -118,6 +122,8 @@ Conditions |> plot_conditions(title = "Figure 2a: Medians and Confidence Interva
 ```
 
 ![](figures/sp-med-case2-conditions-1.png)<!-- -->
+
+#### Analyses of a Comparison
 
 Compute the comparison interval between two levels using a
 paired-samples median difference.

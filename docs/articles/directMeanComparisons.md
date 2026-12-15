@@ -6,12 +6,16 @@ This vignette shows how to supply confidence interval inputs directly
 and use `DEVISE` to assemble, format, and visualize conditions and
 comparisons.
 
-- [Estimates from a Single Source](#estimates-from-a-single-source)
-- [Estimates from Multiple Studies](#estimates-from-multiple-studies)
+- [Use Confidence Intervals from Multiple
+  Conditions](#use-confidence-intervals-from-multiple-conditions)
+- [Use Confidence Intervals from Multiple
+  Studies](#use-confidence-intervals-from-multiple-studies)
 
 ------------------------------------------------------------------------
 
-### Estimates from a Single Source
+### Use Confidence Intervals from Multiple Conditions
+
+#### Analyses of the Conditions
 
 When working with published studies or secondary data sources, you can
 directly input the reported estimates and confidence intervals. This
@@ -31,7 +35,6 @@ Format the condition matrix and visualize the intervals.
 Conditions |> style_matrix(title = "Table 1a: Means and Confidence Intervals for Conditions")
 ```
 
-
     Table 1a: Means and Confidence Intervals for Conditions 
 
     ---------------------------------------- 
@@ -46,7 +49,9 @@ Conditions |> style_matrix(title = "Table 1a: Means and Confidence Intervals for
 Conditions |> plot_conditions(title = "Figure 1a: Means and Confidence Intervals for Conditions")
 ```
 
-![Estimates from a Single Source](figures/direct-case1-conditions-1.png)<!-- -->
+![](figures/direct-case1-conditions-1.png)<!-- -->
+
+#### Analyses of a Comparison
 
 Enter the comparison statistics for the selected conditions.
 
@@ -60,7 +65,6 @@ Present the comparison in a formatted table and plot.
 ``` r
 Comparison |> style_matrix(title = "Table 1b: Means and Confidence Intervals for a Comparison")
 ```
-
 
     Table 1b: Means and Confidence Intervals for a Comparison 
 
@@ -76,9 +80,11 @@ Comparison |> style_matrix(title = "Table 1b: Means and Confidence Intervals for
 Comparison |> plot_comparison(title = "Figure 1b: Means and Confidence Intervals for a Comparison")
 ```
 
-![Estimates from a Single Source](figures/direct-case1-comparison-1.png)<!-- -->
+![](figures/direct-case1-comparison-1.png)<!-- -->
 
-### Estimates from Multiple Studies
+### Use Confidence Intervals from Multiple Studies
+
+#### Analyses of the Conditions
 
 When synthesizing results from multiple publications, `DEVISE` makes it
 easy to organize and present findings from different sources.
@@ -90,12 +96,11 @@ c(Estimate = 11.200, LL = 9.654, UL = 12.746) -> Study3
 rbind(Study1, Study2, Study3) |> name_rows(c("Study 1", "Study 2", "Study 3")) -> Studies
 ```
 
-Format and visualize results from multiple sources for comparison.
+Format and visualize results from multiple sources.
 
 ``` r
 Studies |> style_matrix(title = "Table 2: Means and Confidence Intervals Across Studies")
 ```
-
 
     Table 2: Means and Confidence Intervals Across Studies 
 
@@ -111,4 +116,4 @@ Studies |> style_matrix(title = "Table 2: Means and Confidence Intervals Across 
 Studies |> plot_conditions(title = "Figure 2: Means and Confidence Intervals Across Studies")
 ```
 
-![Estimates from Multiple Studies](figures/direct-case2-studies-1.png)<!-- -->
+![](figures/direct-case2-studies-1.png)<!-- -->

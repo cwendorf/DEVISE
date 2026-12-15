@@ -24,15 +24,16 @@ library(EASI)
 
 ## Mean Comparisons with `EASI`
 
-This vignette demonstrates two workflows with EASI: one using raw data and one using summary statistics. Each workflow follows the same pattern of building condition intervals, then generating a comparison.
-
+This vignette demonstrates two workflows with EASI: one using raw data and one using summary statistics. 
 ```{r toc, echo=FALSE}
 knitr::current_input() |> revised_toc(base_level = 3, toc_depth = 1)
 ```
 
 ---
 
-### Confidence Intervals from Raw Data Input
+### Calculate Confidence Intervals from Raw Data
+
+#### Analyses of the Conditions
 
 Create a factor and outcome vector for the raw-data workflow.
 
@@ -54,6 +55,8 @@ Conditions |> style_matrix(title = "Table 1a: Means and Confidence Intervals for
 Conditions |> plot_conditions(title = "Figure 1a: Means and Confidence Intervals for Conditions")
 ```
 
+#### Analyses of a Comparison
+
 Estimate the comparison intervals for the selected conditions.
 
 ```{r}
@@ -67,7 +70,9 @@ Comparison |> style_matrix(title = "Table 1b: Means and Confidence Intervals for
 Comparison |> plot_comparison(title = "Figure 1b: Means and Confidence Intervals for a Comparison")
 ```
 
-### Confidence Intervals from Summary Statistics Input
+### Calculate Confidence Intervals from Summary Statistics
+
+#### Analyses of the Conditions
 
 Provide summary statistics to demonstrate the summary-input workflow.
 
@@ -90,6 +95,8 @@ Format and visualize the condition intervals.
 Conditions |> style_matrix(title = "Table 2a: Means and Confidence Intervals for Conditions")
 Conditions |> plot_conditions(title = "Figure 2a: Means and Confidence Intervals for Conditions")
 ```
+
+#### Analyses of a Comparison
 
 Compute the comparison interval for the summary-input workflow.
 

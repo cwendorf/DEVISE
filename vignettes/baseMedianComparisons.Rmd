@@ -1,0 +1,79 @@
+---
+title: "Median Comparisons with Base R"
+output:
+  github_document:
+    preserve_yaml: FALSE
+vignette: >
+  %\VignetteIndexEntry{Median Comparisons with Base R}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include=FALSE}
+knitr::opts_chunk$set(fig.width = 7, fig.height = 7, fig.path = "figures/", echo = TRUE, warning = FALSE, message = FALSE, comment = NA)
+devtools::source_gist("8e6e5dc401e3fc1042ef7a030f9d19c7", filename = "revised_toc.R")
+```
+
+```{r, include=FALSE}
+if (!require(remotes)) install.packages("remotes")
+if (!require(DEVISE)) {remotes::install_github("cwendorf/DEVISE")}
+library(DEVISE)
+```
+
+## Median Comparisons with Base R
+
+This vignette demonstrates a median comparison workflow using the base R for data entry and interval computation, with `DEVISE` for interval extraction and visualization. 
+
+```{r toc, echo=FALSE}
+knitr::current_input() |> revised_toc(base_level = 3, toc_depth = 1)
+```
+
+---
+
+### Calculate Confidence Intervals from Raw Data
+
+#### Analyses of the Conditions
+
+Enter the data.
+
+```{r}
+y1 <- c(5.4, 6.1, 6.8, 7.0, 7.2, 7.5, 7.7, 7.9, 8.1, 8.4)
+y2 <- c(6.0, 7.2, 8.1, 8.7, 9.0, 9.2, 9.6, 9.9, 10.1, 10.4)
+y3 <- c(7.1, 8.0, 9.2, 9.8, 10.0, 10.5, 10.9, 11.3, 11.9, 12.4)
+```
+
+Compute confidence intervals for each level.
+
+```{r}
+wilcox.test(y1, conf.int = TRUE) |> extract_intervals() -> Level1
+wilcox.test(y2, conf.int = TRUE) |> extract_intervals() -> Level2
+wilcox.test(y3, conf.int = TRUE) |> extract_intervals() -> Level3
+rbind(Level1, Level2, Level3) |>
+  name_rows(c("Level 1", "Level 2", "Level 3")) ->
+  Conditions
+```
+
+Format and visualize the condition intervals.
+
+```{r,base-med-case1-conditions}
+Conditions |> style_matrix(title = "Table 1a: Median-Based Confidence Intervals for Conditions")
+Conditions |> plot_conditions(title = "Figure 1a: Median-Based Confidence Intervals for Conditions")
+```
+
+#### Analyses of a Comparison
+
+Compute the comparison interval between Level 3 and Level 1 directly.
+
+```{r}
+wilcox.test(y3, y1, conf.int = TRUE) |> extract_intervals() -> Difference
+rbind(Level1, Level3, Difference) |>
+  name_rows(c("Level 1", "Level 3", "Comparison")) ->
+  Comparison
+```
+
+Present the comparison in a formatted table and plot.
+
+```{r,base-med-case1-comparison}
+Comparison |> style_matrix(title = "Table 1b: Median-Based Confidence Interval for a Comparison")
+Comparison |> plot_comparison(title = "Figure 1b: Median-Based Confidence Interval for a Comparison")
+```

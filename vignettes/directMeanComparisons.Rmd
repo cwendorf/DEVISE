@@ -30,7 +30,9 @@ knitr::current_input() |> revised_toc(base_level = 3, toc_depth = 1)
 
 ---
 
-### Estimates from a Single Source
+### Use Confidence Intervals from Multiple Conditions
+
+#### Analyses of the Conditions
 
 When working with published studies or secondary data sources, you can directly input the reported estimates and confidence intervals. This approach is useful for meta-analyses, literature reviews, or when reconstructing results from research reports.
 
@@ -48,6 +50,8 @@ Conditions |> style_matrix(title = "Table 1a: Means and Confidence Intervals for
 Conditions |> plot_conditions(title = "Figure 1a: Means and Confidence Intervals for Conditions")
 ```
 
+#### Analyses of a Comparison
+
 Enter the comparison statistics for the selected conditions.
 
 ```{r}
@@ -62,7 +66,9 @@ Comparison |> style_matrix(title = "Table 1b: Means and Confidence Intervals for
 Comparison |> plot_comparison(title = "Figure 1b: Means and Confidence Intervals for a Comparison")
 ```
 
-### Estimates from Multiple Studies
+### Use Confidence Intervals from Multiple Studies
+
+#### Analyses of the Conditions
 
 When synthesizing results from multiple publications, `DEVISE` makes it easy to organize and present findings from different sources.
 
@@ -73,7 +79,7 @@ c(Estimate = 11.200, LL = 9.654, UL = 12.746) -> Study3
 rbind(Study1, Study2, Study3) |> name_rows(c("Study 1", "Study 2", "Study 3")) -> Studies
 ```
 
-Format and visualize results from multiple sources for comparison.
+Format and visualize results from multiple sources.
 
 ```{r,direct-case2-studies}
 Studies |> style_matrix(title = "Table 2: Means and Confidence Intervals Across Studies")

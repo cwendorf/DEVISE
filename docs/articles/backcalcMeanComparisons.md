@@ -2,17 +2,18 @@
 
 ## Mean Comparisons with `backcalc`
 
-This vignette demonstrates a mean comparison workflow using `backcalc`
-to derive summary statistics and `DEVISE` to format and plot the
-results. In each case, the steps progress from computing condition
-intervals to a final comparison.
+This vingette shows how to use `backcalc` to infer confidence intervals
+from summary statistics and from incomplete study statistics, and then
+use `DEVISE` to format and plot the results.
 
 - [Calculate Confidence Intervals from Summary Statistics](#calculate-confidence-intervals-from-summary-statistics)
-- [Reconstruct Confidence Intervals from t Tests](#reconstruct-confidence-intervals-from-t-tests)
+- [Reconstruct Confidence Intervals from Study Statistics](#reconstruct-confidence-intervals-from-study-statistics)
 
 ------------------------------------------------------------------------
 
 ### Calculate Confidence Intervals from Summary Statistics
+
+#### Analyses of the Conditions
 
 Use backcalc to compute confidence intervals for each condition from
 summary statistics.
@@ -30,7 +31,6 @@ Format and visualize the condition intervals.
 Conditions |> style_matrix(title = "Table 1a: Means and Confidence Intervals for Conditions")
 ```
 
-
     Table 1a: Means and Confidence Intervals for Conditions 
 
     ---------------------------------------- 
@@ -45,7 +45,9 @@ Conditions |> style_matrix(title = "Table 1a: Means and Confidence Intervals for
 Conditions |> plot_conditions(title = "Figure 1a: Means and Confidence Intervals for Conditions")
 ```
 
-![Calculate Confidence Intervals from Summary Statistics](figures/bc-case1-conditions-1.png)<!-- -->
+![](figures/bc-case1-conditions-1.png)<!-- -->
+
+#### Analyses of a Comparison
 
 Compute the comparison interval between the two selected conditions.
 
@@ -59,7 +61,6 @@ Present the comparison in a formatted table and plot.
 ``` r
 Comparison |> style_matrix(title = "Table 1b: Means and Confidence Intervals for a Comparison")
 ```
-
 
     Table 1b: Means and Confidence Intervals for a Comparison 
 
@@ -75,9 +76,11 @@ Comparison |> style_matrix(title = "Table 1b: Means and Confidence Intervals for
 Comparison |> plot_comparison(title = "Figure 1b: Means and Confidence Intervals for a Comparison")
 ```
 
-![Calculate Confidence Intervals from Summary Statistics](figures/bc-case1-comparison-1.png)<!-- -->
+![](figures/bc-case1-comparison-1.png)<!-- -->
 
-### Reconstruct Confidence Intervals from t Tests
+### Reconstruct Confidence Intervals from Study Statistics
+
+#### Analyses of the Conditions
 
 Suppose a study reports two one-sample t tests against zero for two
 conditions but does not report confidence intervals. The study reports
@@ -95,7 +98,6 @@ Format and visualize the condition intervals.
 Conditions |> style_matrix(title = "Table 2a: Means and Confidence Intervals for the Conditions")
 ```
 
-
     Table 2a: Means and Confidence Intervals for the Conditions 
 
     ---------------------------------------- 
@@ -109,7 +111,9 @@ Conditions |> style_matrix(title = "Table 2a: Means and Confidence Intervals for
 Conditions |> plot_conditions(title = "Figure 2a: Means and Confidence Intervals for the Conditions")
 ```
 
-![Reconstruct Confidence Intervals from t Tests](figures/bc-case2-conditions-1.png)<!-- -->
+![](figures/bc-case2-conditions-1.png)<!-- -->
+
+#### Analyses of a Comparison
 
 To reconstruct the confidence interval for the difference between the
 two means, we use the statistics from the comparison.
@@ -125,7 +129,6 @@ Present the comparison in a formatted table and plot.
 Comparison |> style_matrix(title = "Table 2b: Means and Confidence Intervals for the Comparison")
 ```
 
-
     Table 2b: Means and Confidence Intervals for the Comparison 
 
     ------------------------------------------- 
@@ -140,4 +143,4 @@ Comparison |> style_matrix(title = "Table 2b: Means and Confidence Intervals for
 Comparison |> plot_comparison(title = "Figure 2b: Means and Confidence Intervals for the Comparison")
 ```
 
-![Reconstruct Confidence Intervals from t Tests](figures/bc-case2-comparison-1.png)<!-- -->
+![](figures/bc-case2-comparison-1.png)<!-- -->
